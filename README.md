@@ -115,7 +115,7 @@ ________________________________________<br>
 # Output (Attach Screenshots)
 <img width="1808" height="1198" alt="image" src="https://github.com/user-attachments/assets/fa9d7bf3-4422-482e-b384-4a22a8ae9111" />
 <img width="1635" height="1193" alt="image" src="https://github.com/user-attachments/assets/18498226-31da-44ba-af45-75d967dc1ae4" />
-<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/fc0e20bc-542c-4dab-8159-e422016c3a44" />
+<img width="1586" height="992" alt="image" src="https://github.com/user-attachments/assets/5489d3c4-1a4f-490d-9a8d-87cd2ee99b92" />
 <img width="1883" height="1193" alt="image" src="https://github.com/user-attachments/assets/b86b1d79-675e-4e57-b708-03d88d24e08d" />
 
 •	show ip interface brief on R1 and R2 (after configuration)<br>
